@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+
+# Compiled output
+out/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Extension package
+*.vsix
+
+# Test coverage
+coverage/
+
+# Env files
+.env
